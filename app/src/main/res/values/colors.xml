@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#5B3FD9</color>
+    <color name="colorPrimaryDark">#4A32B0</color>
+    <color name="colorPrimaryLight">#7B64E0</color>
+    <color name="colorAccent">#F5A623</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorSurface">#F8F6FF</color>
+    <color name="colorCardBg">#5B3FD9</color>
+    <color name="colorTextPrimary">#1A1A2E</color>
+    <color name="colorTextSecondary">#6B6B8A</color>
+    <color name="colorIncome">#4CAF50</color>
+    <color name="colorExpense">#E53935</color>
+    <color name="colorChartBar">#D63384</color>
+
+    <color name="colorTransport">#FF9800</color>
+    <color name="colorShopping">#F44336</color>
+    <color name="colorUangSaku">#4CAF50</color>
+    <color name="colorMakanan">#FFC107</color>
+    <color name="colorKebutuhan">#2196F3</color>
+    <color name="colorKeinginan">#9C27B0</color>
+    <color name="colorTabungan">#009688</color>
+
+    <color name="colorBorder">#E0E0E5</color>
+    <color name="colorNumpadBg">#EFEFF5</color>
+    <color name="colorScanBg">#F5F0C0</color>
+
+    <color name="colorLavenderInput">#EAE7FB</color>
+    <color name="colorLavenderButton">#DCD6F7</color>
+    <color name="colorLavenderIcon">#EDE9FA</color>
+    <color name="colorMutedDivider">#E5E5EC</color>
+    <color name="colorCategoryIconBg">#DDEEFE</color>
+    <color name="colorCategorySelectedBg">#EFEFF3</color>
+    <color name="colorBalanceInner">#4A2BC8</color>
+    <color name="colorAvatarBg">#E3D5FA</color>
+    <color name="colorPieOrange">#E89B3A</color>
+    <color name="colorPieRed">#D43A2F</color>
+    <color name="colorPieBrown">#7A4318</color>
+    <color name="colorBarIncome">#3F1FD9</color>
+    <color name="colorBarExpense">#D63384</color>
+    <color name="colorBarEmpty">#D9D9E2</color>
+    <color name="colorOnboardingBg">#FFFFFF</color>
+</resources>
